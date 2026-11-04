@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Acadêmico DS II</title>
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!--
+    A ordem dos scripts importa:
+    1º Model  -> define as regras e os dados
+    2º View   -> define como os dados são exibidos/perguntados
+    3º Controller -> usa Model e View juntos
+
+    O atributo "defer" faz o navegador baixar os arquivos
+    em paralelo, mas executá-los só depois que o HTML
+    terminar de carregar, e sempre na ordem em que
+    aparecem aqui.
+  -->
+  <script src="./js/model/aluno-model.js" defer></script>
+  <script src="./js/view/aluno-view.js" defer></script>
+  <script src="./js/controller/aluno-controller.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Sistema Acadêmico DS II</h1>
+    <p>Primeira versão do sistema utilizando MVC e JSON.</p>
+    <p>Abra o console do navegador para acompanhar a execução.</p>
+  </main>
+</body>
+</html>
